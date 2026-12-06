@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# IDE configuration
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
