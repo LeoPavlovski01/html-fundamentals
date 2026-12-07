@@ -1,9 +1,9 @@
-# Dependencies
-node_modules/
-
 # IDE configuration
 .idea/
 
-# Operating system files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+
+# Course reference files
+/10_lesson_starter/
+/10_lesson_author/
