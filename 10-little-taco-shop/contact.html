@@ -2,10 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" href="favicon.ico" type="image/x-icon" />
@@ -13,29 +10,31 @@
   </head>
   <body>
     <article>
-      <h1>Contact Us</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li>
-            <a href="index.html#about"
-              >About<abbr title="Little Taco Shop">LTS</abbr></a
-            >
-          </li>
-          <li><a href="index.html#menu">Our Menu</a></li>
-          <li><a href="hours.html">Store Hours</a></li>
-        </ul>
-        <figure>
-          <img
-            src="img/tacos_close_up_400x260.png"
-            loading="lazy"
-            alt="icon"
-            width="400"
-            height="260"
-          />
-          <figcaption>Little Taco Shop Tacos</figcaption>
-        </figure>
-      </nav>
+      <header>
+        <h1>Contact Us</h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li>
+              <a href="index.html#about"
+                >About<abbr title="Little Taco Shop">LTS</abbr></a
+              >
+            </li>
+            <li><a href="index.html#menu">Our Menu</a></li>
+            <li><a href="hours.html">Store Hours</a></li>
+          </ul>
+        </nav>
+      </header>
+      <figure>
+        <img
+          src="img/tacos_close_up_400x260.png"
+          loading="lazy"
+          alt="icon"
+          width="400"
+          height="260"
+        />
+        <figcaption>Little Taco Shop Tacos</figcaption>
+      </figure>
       <main>
         <section id="contact">
           <h2>Our Contact Form</h2>
@@ -45,6 +44,7 @@
               <p>
                 <label for="firstName">Name:</label>
                 <input
+                  type="text"
                   name="firstName"
                   id="firstName"
                   placeholder="Your Name"
@@ -55,7 +55,13 @@
               </p>
               <p>
                 <label for="Email">Email:</label>
-                <input name="Email" id="Email" placeholder="Your Email" />
+                <input
+                  type="email"
+                  name="Email"
+                  id="Email"
+                  placeholder="Your Email"
+                  required
+                />
               </p>
 
               <label for="message">Your Message:</label>
